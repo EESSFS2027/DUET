@@ -1,0 +1,513 @@
+[
+ {
+  "id": "h1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You were just born inside a human bone.",
+  "sub": "You were just born inside a human bone."
+ },
+ {
+  "id": "h2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You have no brain, no heart, and soon, you'll lose your DNA.",
+  "sub": "You have no brain, no heart, and soon, you'll lose your DNA."
+ },
+ {
+  "id": "h3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You have roughly a hundred and twenty days to live.",
+  "sub": "You have roughly 120 days to live."
+ },
+ {
+  "id": "h4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And you cannot stop moving.",
+  "sub": "And you cannot stop moving."
+ },
+ {
+  "id": "k1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "For the next five minutes, you're a red blood cell.",
+  "sub": "For the next five minutes, you're a red blood cell."
+ },
+ {
+  "id": "k2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You're smaller than the width of a human hair, but the survival of an entire body depends on cells like you.",
+  "sub": "You're smaller than the width of a human hair,|but the survival of an entire body depends on cells like you."
+ },
+ {
+  "id": "k3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You'll travel through the heart, squeeze through passages narrower than yourself, and deliver oxygen to places you'll never see.",
+  "sub": "You'll travel through the heart, squeeze through passages narrower than yourself,|and deliver oxygen to places you'll never see."
+ },
+ {
+  "id": "k4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Eventually, the very body you're keeping alive will destroy you.",
+  "sub": "Eventually, the very body you're keeping alive|will destroy you."
+ },
+ {
+  "id": "a1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your story begins inside the bone marrow.",
+  "sub": "Your story begins inside the bone marrow."
+ },
+ {
+  "id": "a2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Surrounded by millions of developing cells, you slowly transform into something designed for one purpose: transporting oxygen.",
+  "sub": "Surrounded by millions of developing cells, you slowly transform|into something designed for one purpose: transporting oxygen."
+ },
+ {
+  "id": "a3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "As you mature, something unusual happens.",
+  "sub": "As you mature, something unusual happens."
+ },
+ {
+  "id": "a4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You eject your nucleus, losing most of your genetic material.",
+  "sub": "You eject your nucleus, losing most of your genetic material."
+ },
+ {
+  "id": "a5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You also lose your mitochondria.",
+  "sub": "You also lose your mitochondria."
+ },
+ {
+  "id": "a6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Most human cells would struggle to survive without this equipment, but you're different.",
+  "sub": "Most human cells would struggle to survive without this equipment,|but you're different."
+ },
+ {
+  "id": "a7",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Removing these structures creates more space for haemoglobin, a protein that allows you to carry oxygen.",
+  "sub": "Removing these structures creates more space for haemoglobin,|a protein that allows you to carry oxygen."
+ },
+ {
+  "id": "a8",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your shape changes into a flexible disc with a depression on either side.",
+  "sub": "Your shape changes into a flexible disc|with a depression on either side."
+ },
+ {
+  "id": "a9",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You're now ready to enter the bloodstream.",
+  "sub": "You're now ready to enter the bloodstream."
+ },
+ {
+  "id": "a10",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Almost immediately, you're swept away by a current of fluid called plasma.",
+  "sub": "Almost immediately, you're swept away|by a current of fluid called plasma."
+ },
+ {
+  "id": "a11",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Millions of other red blood cells surround you, all travelling through the same enormous network.",
+  "sub": "Millions of other red blood cells surround you,|all travelling through the same enormous network."
+ },
+ {
+  "id": "a12",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Eventually, you arrive at the right side of the heart.",
+  "sub": "Eventually, you arrive at the right side of the heart."
+ },
+ {
+  "id": "a13",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "The muscles contract.",
+  "sub": "The muscles contract."
+ },
+ {
+  "id": "a14",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You're launched toward the lungs.",
+  "sub": "You're launched toward the lungs."
+ },
+ {
+  "id": "r1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But here's something strange.",
+  "sub": "But here's something strange."
+ },
+ {
+  "id": "r2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Even though your entire existence revolves around carrying oxygen, you don't use it to produce energy through mitochondrial respiration yourself.",
+  "sub": "Even though your entire existence revolves around carrying oxygen,|you don't use it to produce energy|through mitochondrial respiration yourself."
+ },
+ {
+  "id": "b1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Inside the lungs, you enter a network of microscopic blood vessels surrounding tiny air sacs.",
+  "sub": "Inside the lungs, you enter a network of microscopic blood vessels|surrounding tiny air sacs."
+ },
+ {
+  "id": "b2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Oxygen molecules cross into your bloodstream and attach to your haemoglobin.",
+  "sub": "Oxygen molecules cross into your bloodstream|and attach to your haemoglobin."
+ },
+ {
+  "id": "b3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You're fully loaded.",
+  "sub": "You're fully loaded."
+ },
+ {
+  "id": "b4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You return to the left side of the heart, where another powerful contraction sends you into the largest artery in the body.",
+  "sub": "You return to the left side of the heart, where another powerful contraction|sends you into the largest artery in the body."
+ },
+ {
+  "id": "b5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "This time, you're heading toward the brain.",
+  "sub": "This time, you're heading toward the brain."
+ },
+ {
+  "id": "b6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "The blood vessels become progressively narrower.",
+  "sub": "The blood vessels become progressively narrower."
+ },
+ {
+  "id": "b7",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Eventually, you encounter a passage smaller than your normal diameter.",
+  "sub": "Eventually, you encounter a passage|smaller than your normal diameter."
+ },
+ {
+  "id": "b8",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You bend, twist and squeeze through it.",
+  "sub": "You bend, twist and squeeze through it."
+ },
+ {
+  "id": "b9",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Without your flexible membrane, you wouldn't make it.",
+  "sub": "Without your flexible membrane, you wouldn't make it."
+ },
+ {
+  "id": "b10",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Nearby brain cells are constantly consuming oxygen. As you pass them, some of the oxygen you're carrying is released.",
+  "sub": "Nearby brain cells are constantly consuming oxygen.|As you pass them, some of the oxygen you're carrying is released."
+ },
+ {
+  "id": "b11",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your colour becomes a darker shade of red.",
+  "sub": "Your colour becomes a darker shade of red."
+ },
+ {
+  "id": "b12",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You've completed your delivery.",
+  "sub": "You've completed your delivery."
+ },
+ {
+  "id": "b13",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But there is no time to rest.",
+  "sub": "But there is no time to rest."
+ },
+ {
+  "id": "b14",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You're carried back toward the heart, then toward the lungs, where the entire journey begins again.",
+  "sub": "You're carried back toward the heart, then toward the lungs,|where the entire journey begins again."
+ },
+ {
+  "id": "b15",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Days pass.",
+  "sub": "Days pass."
+ },
+ {
+  "id": "b16",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You travel through muscles while your human runs. You deliver oxygen while they sleep. You continue working while they eat, laugh and dream.",
+  "sub": "You travel through muscles while your human runs.|You deliver oxygen while they sleep.|You continue working while they eat, laugh and dream."
+ },
+ {
+  "id": "b17",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "They never notice you.",
+  "sub": "They never notice you."
+ },
+ {
+  "id": "b18",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And with every journey, you're getting older.",
+  "sub": "And with every journey, you're getting older."
+ },
+ {
+  "id": "b19",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your membrane gradually deteriorates, and squeezing through narrow vessels becomes increasingly difficult.",
+  "sub": "Your membrane gradually deteriorates, and squeezing through narrow vessels|becomes increasingly difficult."
+ },
+ {
+  "id": "s1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You've spent months keeping this human alive.",
+  "sub": "You've spent months keeping this human alive."
+ },
+ {
+  "id": "s2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But now, your own body has become a problem.",
+  "sub": "But now, your own body has become a problem."
+ },
+ {
+  "id": "s3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And an organ is waiting to find you.",
+  "sub": "And an organ is waiting to find you."
+ },
+ {
+  "id": "c1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You enter the spleen.",
+  "sub": "You enter the spleen."
+ },
+ {
+  "id": "c2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Unlike many of the places you've travelled through, this organ acts as a biological inspection system.",
+  "sub": "Unlike many of the places you've travelled through,|this organ acts as a biological inspection system."
+ },
+ {
+  "id": "c3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Healthy red blood cells can deform enough to pass through its narrow channels.",
+  "sub": "Healthy red blood cells can deform enough|to pass through its narrow channels."
+ },
+ {
+  "id": "c4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You try to do the same.",
+  "sub": "You try to do the same."
+ },
+ {
+  "id": "c5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But this time, your ageing membrane struggles.",
+  "sub": "But this time, your ageing membrane struggles."
+ },
+ {
+  "id": "c6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You become trapped.",
+  "sub": "You become trapped."
+ },
+ {
+  "id": "c7",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Nearby, a specialised immune cell called a macrophage recognises that you're damaged.",
+  "sub": "Nearby, a specialised immune cell called a macrophage|recognises that you're damaged."
+ },
+ {
+  "id": "c8",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "It approaches.",
+  "sub": "It approaches."
+ },
+ {
+  "id": "c9",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Instead of repairing you, it engulfs you.",
+  "sub": "Instead of repairing you, it engulfs you."
+ },
+ {
+  "id": "c10",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "After approximately a hundred and twenty days of circulation, your existence as a red blood cell comes to an end.",
+  "sub": "After approximately 120 days of circulation,|your existence as a red blood cell comes to an end."
+ },
+ {
+  "id": "c11",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But remarkably, not everything inside you is destroyed.",
+  "sub": "But remarkably, not everything inside you is destroyed."
+ },
+ {
+  "id": "c12",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your haemoglobin is broken down.",
+  "sub": "Your haemoglobin is broken down."
+ },
+ {
+  "id": "c13",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "The iron it contained is recovered and transported through the bloodstream.",
+  "sub": "The iron it contained is recovered|and transported through the bloodstream."
+ },
+ {
+  "id": "c14",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Some of that iron eventually returns to the bone marrow.",
+  "sub": "Some of that iron eventually returns to the bone marrow."
+ },
+ {
+  "id": "c15",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "There, another red blood cell is forming.",
+  "sub": "There, another red blood cell is forming."
+ },
+ {
+  "id": "c16",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "It needs iron to build its own haemoglobin.",
+  "sub": "It needs iron to build its own haemoglobin."
+ },
+ {
+  "id": "c17",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And some of the material that once belonged to you becomes part of it.",
+  "sub": "And some of the material that once belonged to you|becomes part of it."
+ },
+ {
+  "id": "c18",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "A new cell enters the bloodstream.",
+  "sub": "A new cell enters the bloodstream."
+ },
+ {
+  "id": "c19",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "The heart contracts.",
+  "sub": "The heart contracts."
+ },
+ {
+  "id": "c20",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "The journey begins again.",
+  "sub": "The journey begins again."
+ },
+ {
+  "id": "y1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "While you watched this video, your bone marrow was producing hundreds of millions of new red blood cells.",
+  "sub": "While you watched this video, your bone marrow was producing|hundreds of millions of new red blood cells."
+ },
+ {
+  "id": "y2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Some are beginning their first journey.",
+  "sub": "Some are beginning their first journey."
+ },
+ {
+  "id": "y3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Others are completing their last.",
+  "sub": "Others are completing their last."
+ },
+ {
+  "id": "y4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And this has been happening inside you your entire life.",
+  "sub": "And this has been happening inside you your entire life."
+ },
+ {
+  "id": "z1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "In your next life, would you rather become a virus, a water molecule, or a lightning bolt?",
+  "sub": "In your next life, would you rather become|a virus, a water molecule, or a lightning bolt?"
+ },
+ {
+  "id": "z2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Choose in the comments.",
+  "sub": "Choose in the comments."
+ },
+ {
+  "id": "z3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Welcome to Unseen Interactive.",
+  "sub": "Welcome to Unseen Interactive."
+ }
+]

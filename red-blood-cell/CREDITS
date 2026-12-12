@@ -1,0 +1,25 @@
+POV: You're a Red Blood Cell — credits for third-party assets
+
+Font
+  Jost — SIL Open Font License 1.1 (fonts/), via Google Fonts
+
+Voice
+  Narration: Microsoft Edge neural text-to-speech, voice "en-US-AvaMultilingualNeural", via the open-source edge-tts client.
+  Use of the generated speech is subject to Microsoft's terms of service; check them before monetized use.
+
+Speech check
+  faster-whisper (MIT) — used to check the narration and time the subtitles
+
+Music samples (the score itself is original)
+  Piano: "Salamander Grand Piano V3" by Alexander Holm, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios),
+  Versilian Community Sample Library (Versilian Studios)
+
+Sound effects
+  Synthesised in code (no samples)
+
+Art
+  All drawings made in code for this film. Style: "flat-space-explainer" from the Lemo-Opuscar library.
+
+References (content)
+  Standard physiology and haematology figures; see FACTS.md.
