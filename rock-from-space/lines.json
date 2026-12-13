@@ -1,0 +1,562 @@
+[
+ {
+  "id": "h1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "See this rock?",
+  "sub": "See this rock?"
+ },
+ {
+  "id": "h2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "It's older than Earth itself.",
+  "sub": "It's older than Earth itself."
+ },
+ {
+  "id": "h3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "It spent billions of years travelling through space, survived a journey through fire, and somehow ended up here.",
+  "sub": "It spent billions of years travelling through space,|survived a journey through fire, and somehow ended up here."
+ },
+ {
+  "id": "h4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Now imagine you're that rock.",
+  "sub": "Now imagine you're that rock."
+ },
+ {
+  "id": "k1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Let's go back 4.5 billion years.",
+  "sub": "Let's go back 4.5 billion years."
+ },
+ {
+  "id": "k2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Earth doesn't exist yet. Neither does the Moon.",
+  "sub": "Earth doesn't exist yet. Neither does the Moon."
+ },
+ {
+  "id": "k3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You're surrounded by an enormous cloud of dust, gas and rocky debris orbiting a young star.",
+  "sub": "You're surrounded by an enormous cloud of dust, gas|and rocky debris orbiting a young star."
+ },
+ {
+  "id": "k4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You have no idea that one day, a planet will form, life will emerge, and a human will hold you in their hand.",
+  "sub": "You have no idea that one day, a planet will form,|life will emerge, and a human will hold you in their hand."
+ },
+ {
+  "id": "k5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But first, you have to survive.",
+  "sub": "But first, you have to survive."
+ },
+ {
+  "id": "a1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your existence begins as a collection of tiny mineral particles.",
+  "sub": "Your existence begins as a collection of tiny mineral particles."
+ },
+ {
+  "id": "a2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Around you, countless pieces of material collide and accumulate.",
+  "sub": "Around you, countless pieces of material collide and accumulate."
+ },
+ {
+  "id": "a3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Over time, they form larger rocky bodies.",
+  "sub": "Over time, they form larger rocky bodies."
+ },
+ {
+  "id": "a4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You become part of an asteroid orbiting the Sun.",
+  "sub": "You become part of an asteroid orbiting the Sun."
+ },
+ {
+  "id": "a5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "There is no weather here.",
+  "sub": "There is no weather here."
+ },
+ {
+  "id": "a6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "No oceans. No forests. No familiar landscapes.",
+  "sub": "No oceans. No forests. No familiar landscapes."
+ },
+ {
+  "id": "a7",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Just rock, darkness and the occasional collision.",
+  "sub": "Just rock, darkness and the occasional collision."
+ },
+ {
+  "id": "a8",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Millions of years pass.",
+  "sub": "Millions of years pass."
+ },
+ {
+  "id": "a9",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Then hundreds of millions.",
+  "sub": "Then hundreds of millions."
+ },
+ {
+  "id": "a10",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Meanwhile, Earth is forming somewhere else in the solar system.",
+  "sub": "Meanwhile, Earth is forming somewhere else in the solar system."
+ },
+ {
+  "id": "a11",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Oceans appear. Life evolves. Dinosaurs emerge and eventually disappear.",
+  "sub": "Oceans appear. Life evolves.|Dinosaurs emerge and eventually disappear."
+ },
+ {
+  "id": "a12",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And you're still inside an asteroid.",
+  "sub": "And you're still inside an asteroid."
+ },
+ {
+  "id": "a13",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Until one day, another rocky body collides with it.",
+  "sub": "Until one day, another rocky body collides with it."
+ },
+ {
+  "id": "a14",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "The impact sends fractured pieces flying into space.",
+  "sub": "The impact sends fractured pieces flying into space."
+ },
+ {
+  "id": "a15",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You're one of them.",
+  "sub": "You're one of them."
+ },
+ {
+  "id": "a16",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Separated from your parent asteroid, you begin a new orbit around the Sun.",
+  "sub": "Separated from your parent asteroid,|you begin a new orbit around the Sun."
+ },
+ {
+  "id": "a17",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You're now what scientists call a meteoroid.",
+  "sub": "You're now what scientists call a meteoroid."
+ },
+ {
+  "id": "r1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "For billions of years, you've survived in space.",
+  "sub": "For billions of years, you've survived in space."
+ },
+ {
+  "id": "r2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But something is about to interrupt your journey.",
+  "sub": "But something is about to interrupt your journey."
+ },
+ {
+  "id": "r3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And it's a planet you've never visited before.",
+  "sub": "And it's a planet you've never visited before."
+ },
+ {
+  "id": "b1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Gravitational interactions gradually alter your orbit.",
+  "sub": "Gravitational interactions gradually alter your orbit."
+ },
+ {
+  "id": "b2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Eventually, your path crosses Earth's.",
+  "sub": "Eventually, your path crosses Earth's."
+ },
+ {
+  "id": "b3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "The blue planet grows larger as you approach.",
+  "sub": "The blue planet grows larger as you approach."
+ },
+ {
+  "id": "b4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You're travelling at thousands of miles per hour.",
+  "sub": "You're travelling at thousands of miles per hour."
+ },
+ {
+  "id": "b5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "At first, everything seems normal.",
+  "sub": "At first, everything seems normal."
+ },
+ {
+  "id": "b6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Then you encounter the upper atmosphere.",
+  "sub": "Then you encounter the upper atmosphere."
+ },
+ {
+  "id": "b7",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Air molecules begin colliding with your surface.",
+  "sub": "Air molecules begin colliding with your surface."
+ },
+ {
+  "id": "b8",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "As you descend, the atmosphere becomes denser.",
+  "sub": "As you descend, the atmosphere becomes denser."
+ },
+ {
+  "id": "b9",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You compress the air ahead of you so rapidly that it becomes intensely hot.",
+  "sub": "You compress the air ahead of you so rapidly|that it becomes intensely hot."
+ },
+ {
+  "id": "b10",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your surface begins heating, melting and losing material.",
+  "sub": "Your surface begins heating, melting and losing material."
+ },
+ {
+  "id": "b11",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Fragments break away.",
+  "sub": "Fragments break away."
+ },
+ {
+  "id": "b12",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Vaporized minerals and heated gases produce a brilliant trail behind you.",
+  "sub": "Vaporized minerals and heated gases|produce a brilliant trail behind you."
+ },
+ {
+  "id": "b13",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Far below, someone looks toward the night sky.",
+  "sub": "Far below, someone looks toward the night sky."
+ },
+ {
+  "id": "b14",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "They see a shooting star.",
+  "sub": "They see a shooting star."
+ },
+ {
+  "id": "b15",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But you're not a star.",
+  "sub": "But you're not a star."
+ },
+ {
+  "id": "b16",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You're a rock fighting to survive its arrival on Earth.",
+  "sub": "You're a rock fighting to survive its arrival on Earth."
+ },
+ {
+  "id": "b17",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "More of your surface disappears through a process called ablation.",
+  "sub": "More of your surface disappears|through a process called ablation."
+ },
+ {
+  "id": "b18",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "The pressure increases.",
+  "sub": "The pressure increases."
+ },
+ {
+  "id": "b19",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your outer layers fracture.",
+  "sub": "Your outer layers fracture."
+ },
+ {
+  "id": "b20",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Pieces of you separate and vanish into the glowing trail.",
+  "sub": "Pieces of you separate and vanish into the glowing trail."
+ },
+ {
+  "id": "b21",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Most small space rocks never reach Earth's surface.",
+  "sub": "Most small space rocks never reach Earth's surface."
+ },
+ {
+  "id": "b22",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But a fragment of you survives.",
+  "sub": "But a fragment of you survives."
+ },
+ {
+  "id": "s1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Here's the surprising part.",
+  "sub": "Here's the surprising part."
+ },
+ {
+  "id": "s2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Even though your outer surface has been melting, your interior may still be relatively cold.",
+  "sub": "Even though your outer surface has been melting,|your interior may still be relatively cold."
+ },
+ {
+  "id": "s3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And the fire is about to disappear.",
+  "sub": "And the fire is about to disappear."
+ },
+ {
+  "id": "c1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "The atmosphere has dramatically reduced your speed.",
+  "sub": "The atmosphere has dramatically reduced your speed."
+ },
+ {
+  "id": "c2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your glowing trail fades.",
+  "sub": "Your glowing trail fades."
+ },
+ {
+  "id": "c3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You're no longer producing the spectacular light that made humans look toward the sky.",
+  "sub": "You're no longer producing the spectacular light|that made humans look toward the sky."
+ },
+ {
+  "id": "c4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You enter a stage known as dark flight.",
+  "sub": "You enter a stage known as dark flight."
+ },
+ {
+  "id": "c5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Gravity continues pulling you downward, while the surrounding air slows your fall.",
+  "sub": "Gravity continues pulling you downward,|while the surrounding air slows your fall."
+ },
+ {
+  "id": "c6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Below you lies an unfamiliar landscape.",
+  "sub": "Below you lies an unfamiliar landscape."
+ },
+ {
+  "id": "c7",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Then, finally, you hit the ground.",
+  "sub": "Then, finally, you hit the ground."
+ },
+ {
+  "id": "c8",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "No enormous explosion.",
+  "sub": "No enormous explosion."
+ },
+ {
+  "id": "c9",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "No gigantic crater.",
+  "sub": "No gigantic crater."
+ },
+ {
+  "id": "c10",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Just a small rock resting on Earth's surface.",
+  "sub": "Just a small rock resting on Earth's surface."
+ },
+ {
+  "id": "c11",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You've become a meteorite.",
+  "sub": "You've become a meteorite."
+ },
+ {
+  "id": "c12",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your exterior is covered by a thin, dark coating formed during your atmospheric journey.",
+  "sub": "Your exterior is covered by a thin, dark coating|formed during your atmospheric journey."
+ },
+ {
+  "id": "c13",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Scientists call it a fusion crust.",
+  "sub": "Scientists call it a fusion crust."
+ },
+ {
+  "id": "c14",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Days later, a human discovers you.",
+  "sub": "Days later, a human discovers you."
+ },
+ {
+  "id": "c15",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "To an ordinary person, you might look like just another rock.",
+  "sub": "To an ordinary person, you might look like just another rock."
+ },
+ {
+  "id": "c16",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But inside you are ancient minerals that preserve evidence of the early solar system.",
+  "sub": "But inside you are ancient minerals|that preserve evidence of the early solar system."
+ },
+ {
+  "id": "c17",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "A scientist could examine your composition, study your microscopic structures and estimate your age.",
+  "sub": "A scientist could examine your composition,|study your microscopic structures and estimate your age."
+ },
+ {
+  "id": "c18",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "After billions of years of drifting through space, you've become a physical record of a time before Earth existed.",
+  "sub": "After billions of years of drifting through space,|you've become a physical record of a time before Earth existed."
+ },
+ {
+  "id": "y1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And now, here you are.",
+  "sub": "And now, here you are."
+ },
+ {
+  "id": "y2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "A small piece of the early solar system, resting in the hands of a species that didn't exist when you began your journey.",
+  "sub": "A small piece of the early solar system, resting in the hands|of a species that didn't exist when you began your journey."
+ },
+ {
+  "id": "y3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You didn't simply fall from the sky.",
+  "sub": "You didn't simply fall from the sky."
+ },
+ {
+  "id": "y4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You carried history with you.",
+  "sub": "You carried history with you."
+ },
+ {
+  "id": "z1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "What should we become next?",
+  "sub": "What should we become next?"
+ },
+ {
+  "id": "z2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "A volcanic crystal, an ancient fossil, or a particle falling into a black hole?",
+  "sub": "A volcanic crystal, an ancient fossil,|or a particle falling into a black hole?"
+ },
+ {
+  "id": "z3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Choose in the comments.",
+  "sub": "Choose in the comments."
+ },
+ {
+  "id": "z4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Welcome to Unseen Interactive.",
+  "sub": "Welcome to Unseen Interactive."
+ }
+]
