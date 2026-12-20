@@ -1,0 +1,380 @@
+[
+ {
+  "id": "h1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You're born around a speck of dust, about two miles above the ground."
+ },
+ {
+  "id": "h2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You're as cold as the inside of a freezer."
+ },
+ {
+  "id": "h3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You'll grow six perfect arms without anyone telling you how."
+ },
+ {
+  "id": "h4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And in about an hour, you'll fall into someone's backyard and disappear."
+ },
+ {
+  "id": "k1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "For the next five minutes, you're a snowflake."
+ },
+ {
+  "id": "k2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Right now, you're nothing. Just a drop of water inside a winter cloud, far below freezing, and still somehow liquid."
+ },
+ {
+  "id": "k3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Everything that happens next will be written into your shape."
+ },
+ {
+  "id": "k4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "By the time you land, your body will be a record of every place you passed through."
+ },
+ {
+  "id": "a1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Here's the strange part. Water up here doesn't freeze just because it's cold."
+ },
+ {
+  "id": "a2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Droplets can stay liquid down to minus forty degrees."
+ },
+ {
+  "id": "a3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "They need something to freeze onto."
+ },
+ {
+  "id": "a4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "A speck of dust. A grain of pollen. Sometimes even a bacterium."
+ },
+ {
+  "id": "a5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You find one. And in an instant, you freeze."
+ },
+ {
+  "id": "a6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You're now a crystal of ice, smaller than the width of a hair."
+ },
+ {
+  "id": "b1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Look closely at yourself. You have six sides."
+ },
+ {
+  "id": "b2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "That's not luck. Water molecules lock together in rings of six."
+ },
+ {
+  "id": "b3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "So every snow crystal on Earth starts as a tiny six-sided prism."
+ },
+ {
+  "id": "b4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Now you start to grow. But not by collecting raindrops."
+ },
+ {
+  "id": "b5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Water vapor in the air turns straight into ice on your surface, molecule by molecule."
+ },
+ {
+  "id": "b6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your six corners stick out the farthest, so they catch the most vapor."
+ },
+ {
+  "id": "b7",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "They grow faster than the rest of you."
+ },
+ {
+  "id": "b8",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your corners become arms."
+ },
+ {
+  "id": "r1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But your arms won't grow the same way all the way down."
+ },
+ {
+  "id": "r2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Every few minutes, the air around you changes. And your body records it."
+ },
+ {
+  "id": "c1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "At about twenty-eight degrees, you grow flat, thin plates."
+ },
+ {
+  "id": "c2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "At about twenty-three, you'd grow long, thin needles instead."
+ },
+ {
+  "id": "c3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And at about five degrees, in very damp air, you grow the classic shape. Star-shaped arms covered in branches."
+ },
+ {
+  "id": "c4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You drift up and down through these layers."
+ },
+ {
+  "id": "c5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Each one adds a different pattern to your arms."
+ },
+ {
+  "id": "c6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And all six arms go through the same air, at the same time."
+ },
+ {
+  "id": "c7",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "That's why they come out matching."
+ },
+ {
+  "id": "c8",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You're now made of around a quintillion water molecules."
+ },
+ {
+  "id": "d1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You're too heavy to float now. You start to fall."
+ },
+ {
+  "id": "d2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Not fast. About three feet every second. Slower than a person walking."
+ },
+ {
+  "id": "d3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "From two miles up, that takes you around an hour."
+ },
+ {
+  "id": "d4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Near the ground, the air warms toward freezing."
+ },
+ {
+  "id": "d5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your arms turn slightly wet and sticky."
+ },
+ {
+  "id": "d6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Other crystals bump into you, and stick."
+ },
+ {
+  "id": "d7",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Most of the big snowflakes people catch on their tongues are clumps like this. Many crystals, falling as one."
+ },
+ {
+  "id": "s1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And here's something humans have wondered about for centuries."
+ },
+ {
+  "id": "s2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "In eighteen eighty-five, a farmer in Vermont named Wilson Bentley photographed a single snow crystal for the first time."
+ },
+ {
+  "id": "s3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "He went on to photograph more than five thousand."
+ },
+ {
+  "id": "s4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "He never found two that matched."
+ },
+ {
+  "id": "s5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Because no other crystal took exactly your path through the sky."
+ },
+ {
+  "id": "e1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You land on a field covered in others like you."
+ },
+ {
+  "id": "e2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Up close, every one of you is clear, like glass."
+ },
+ {
+  "id": "e3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But together, your countless tiny faces bounce light in every direction."
+ },
+ {
+  "id": "e4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "So from far away, you all look white."
+ },
+ {
+  "id": "e5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And something else happens. The world goes quiet."
+ },
+ {
+  "id": "e6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Fresh snow is full of tiny air pockets. Sound goes in, and doesn't come back out."
+ },
+ {
+  "id": "f1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Then the sun comes out."
+ },
+ {
+  "id": "f2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your arms soften. Your branches round off."
+ },
+ {
+  "id": "f3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And the shape that took an hour to build disappears in minutes."
+ },
+ {
+  "id": "f4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You become a drop of water again."
+ },
+ {
+  "id": "f5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You soak into the ground, or run into a stream."
+ },
+ {
+  "id": "f6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "In the western United States, much of the water people drink starts as snow, just like you."
+ },
+ {
+  "id": "y1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your life as a snowflake lasted about as long as a movie."
+ },
+ {
+  "id": "y2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Yet in that time, you built a perfect six-armed crystal, recorded the sky in your shape, and helped quiet a whole town."
+ },
+ {
+  "id": "y3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "All because a drop of water found a speck of dust."
+ },
+ {
+  "id": "z1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your next existence is up to you."
+ },
+ {
+  "id": "z2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "The caffeine in someone's morning coffee, a neutrino passing through Earth, or a tardigrade that survived space."
+ },
+ {
+  "id": "z3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Choose in the comments."
+ },
+ {
+  "id": "z4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Welcome to Unseen Interactive."
+ }
+]
