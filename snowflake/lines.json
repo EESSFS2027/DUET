@@ -9,7 +9,7 @@
   "id": "h2",
   "voice": "en-US-AvaMultilingualNeural",
   "speed": 1.0,
-  "text": "You're as cold as the inside of a freezer."
+  "text": "You're colder than any freezer in your home."
  },
  {
   "id": "h3",
@@ -237,7 +237,7 @@
   "id": "s1",
   "voice": "en-US-AvaMultilingualNeural",
   "speed": 1.0,
-  "text": "And here's something humans have wondered about for centuries."
+  "text": "And here's something humans have wondered about for over a century."
  },
  {
   "id": "s2",
