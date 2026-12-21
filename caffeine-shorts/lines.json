@@ -1,0 +1,110 @@
+[
+ {
+  "id": "x1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Coffee doesn't give you energy. Not even a little."
+ },
+ {
+  "id": "x2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "All day, a molecule called adenosine builds up in your brain. The more there is, the sleepier you feel."
+ },
+ {
+  "id": "x3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Caffeine looks almost exactly like it."
+ },
+ {
+  "id": "x4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "So it slips into the same spots, and blocks them."
+ },
+ {
+  "id": "x5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "The tiredness is still there. Your brain just can't hear it."
+ },
+ {
+  "id": "x6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "So what happens when it wears off? Watch the full video."
+ },
+ {
+  "id": "t1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your three o'clock coffee is still in your brain at midnight."
+ },
+ {
+  "id": "t2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your liver clears about half of the caffeine every five hours or so."
+ },
+ {
+  "id": "t3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Three PM: the whole dose."
+ },
+ {
+  "id": "t4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Eight PM: about half."
+ },
+ {
+  "id": "t5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Midnight: more than a quarter, still blocking the signal that tells you to sleep."
+ },
+ {
+  "id": "t6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Want to see its whole journey through your body? Watch the full video."
+ },
+ {
+  "id": "p1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Caffeine wasn't made for you."
+ },
+ {
+  "id": "p2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Plants make it as a poison, to protect their leaves and seeds from insects."
+ },
+ {
+  "id": "p3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But some plants put a little in their nectar."
+ },
+ {
+  "id": "p4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Bees that drink it remember those flowers better, and keep coming back."
+ },
+ {
+  "id": "p5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Long before humans, caffeine was already changing how creatures behave."
+ },
+ {
+  "id": "p6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "What does it do inside you? Watch the full video."
+ }
+]
