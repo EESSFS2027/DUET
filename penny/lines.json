@@ -1,0 +1,314 @@
+[
+ {
+  "id": "h1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "This penny is balanced on the edge of the Empire State Building, one thousand and fifty feet above the sidewalk."
+ },
+ {
+  "id": "h2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Far below, someone is walking right into its path."
+ },
+ {
+  "id": "h3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You've probably heard the story. If a penny falls from up here, it'll go straight through their skull."
+ },
+ {
+  "id": "h4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Let's find out if that's true."
+ },
+ {
+  "id": "k1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "For the next five minutes, you're a penny."
+ },
+ {
+  "id": "k2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You weigh two and a half grams, and you're three quarters of an inch across."
+ },
+ {
+  "id": "k3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You look like copper. You're not. You're almost all zinc, wrapped in a thin copper coat."
+ },
+ {
+  "id": "k4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And this is only a thought experiment. The real deck has a fence, and nobody should ever drop anything off a building."
+ },
+ {
+  "id": "a1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You come from a long family line."
+ },
+ {
+  "id": "a2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Pennies with Abraham Lincoln on them have been made since nineteen oh nine, a hundred years after he was born."
+ },
+ {
+  "id": "a3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "For most of that time, pennies were mostly copper."
+ },
+ {
+  "id": "a4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Then, in nineteen eighty-two, the Mint switched to cheaper zinc, so you weigh about a fifth less than your grandparents."
+ },
+ {
+  "id": "a5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Even so, by the end, making one of you cost the Mint almost four cents. Remember that."
+ },
+ {
+  "id": "b1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Now, imagine a gust nudges you over the edge."
+ },
+ {
+  "id": "b2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Gravity grabs you, and you speed up every second."
+ },
+ {
+  "id": "b3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "If there were no air at all, you'd fall the whole way in about eight seconds."
+ },
+ {
+  "id": "b4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You'd hit the sidewalk at about one hundred seventy-five miles an hour. Faster than any car on the highway."
+ },
+ {
+  "id": "b5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "That's where the scary story comes from."
+ },
+ {
+  "id": "r1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But you're not falling through nothing. You're falling through air."
+ },
+ {
+  "id": "r2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And air changes everything."
+ },
+ {
+  "id": "c1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Every inch you fall, you have to shove air out of the way."
+ },
+ {
+  "id": "c2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "The faster you go, the harder the air pushes back."
+ },
+ {
+  "id": "c3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And you're the worst possible shape for speed. Flat, wide and very light."
+ },
+ {
+  "id": "c4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "After only about fifty feet, the push of the air matches the pull of gravity."
+ },
+ {
+  "id": "c5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You stop speeding up. That top speed is called terminal velocity."
+ },
+ {
+  "id": "c6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "For a penny, it's only about twenty-five miles an hour."
+ },
+ {
+  "id": "d1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "A physicist at the University of Virginia, Louis Bloomfield, tested this with wind tunnels and helium balloons."
+ },
+ {
+  "id": "d2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "He found that pennies don't drop like bullets. They wobble and flip, and flutter down like a leaf."
+ },
+ {
+  "id": "d3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "So for the next thousand feet, you just tumble along at that same gentle speed."
+ },
+ {
+  "id": "d4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Twenty-five miles an hour sounds fast. But small hailstones, about your size, can fall that fast too."
+ },
+ {
+  "id": "d5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "People get caught in hail like that all the time. It stings. It doesn't go through their heads."
+ },
+ {
+  "id": "s1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And you might not even make it to the street."
+ },
+ {
+  "id": "s2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "When the TV show MythBusters looked into this, they found that updrafts and the building's lower roofs would likely stop a penny from ever reaching the sidewalk."
+ },
+ {
+  "id": "s3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "A coin as light as you can be pushed back by the wind, or land on a ledge partway down."
+ },
+ {
+  "id": "e1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But say you're lucky, and you make it all the way down."
+ },
+ {
+  "id": "e2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "About half a minute after you left the deck, you tap the person on the head."
+ },
+ {
+  "id": "e3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Bloomfield says it would feel like a flick on the forehead, and not even a very hard one."
+ },
+ {
+  "id": "e4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "One of his own pennies once bounced off his face. It didn't hurt him."
+ },
+ {
+  "id": "e5",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "And the sidewalk? MythBusters even fired pennies from a rifle, and still couldn't make one punch through concrete."
+ },
+ {
+  "id": "e6",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "So the story is wrong. A falling penny won't kill you."
+ },
+ {
+  "id": "f1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But the story isn't wrong about everything that falls."
+ },
+ {
+  "id": "f2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "A ballpoint pen is heavier and pointed. Some pens don't flutter. They drop like an arrow."
+ },
+ {
+  "id": "f3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Bloomfield warned a pen like that might come down at around two hundred miles an hour, fast enough to seriously hurt someone."
+ },
+ {
+  "id": "f4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "That's why the deck has a fence. And it's why nobody should ever drop anything, from any height, onto people below."
+ },
+ {
+  "id": "y1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You land on the sidewalk with a tiny clink."
+ },
+ {
+  "id": "y2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Someone picks you up and turns you over. To them, you're just one cent."
+ },
+ {
+  "id": "y3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But you might be one of the last. In November twenty twenty-five, the US Mint struck its final penny for everyday use."
+ },
+ {
+  "id": "y4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "After more than two hundred thirty years, you finally fell. Just not the way the story said."
+ },
+ {
+  "id": "z1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Your next existence is up to you."
+ },
+ {
+  "id": "z2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "A popcorn kernel in the microwave, a tardigrade that survived space, or the caffeine in your coffee."
+ },
+ {
+  "id": "z3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Choose in the comments."
+ },
+ {
+  "id": "z4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Welcome to Unseen Interactive."
+ }
+]

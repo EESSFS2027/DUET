@@ -1,0 +1,74 @@
+[
+ {
+  "id": "x1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "Would a penny dropped from the Empire State Building kill you?"
+ },
+ {
+  "id": "x2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "With no air, it would hit at about one hundred seventy-five miles an hour."
+ },
+ {
+  "id": "x3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But the air pushes back. After about fifty feet, a penny stops speeding up, at around twenty-five miles an hour."
+ },
+ {
+  "id": "x4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "It would feel like a flick on the forehead. Watch the full video."
+ },
+ {
+  "id": "m1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "A falling penny won't hurt you much. A falling pen might."
+ },
+ {
+  "id": "m2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "A penny flutters down like a leaf."
+ },
+ {
+  "id": "m3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But some pens drop point first, like an arrow, and a physicist warned they could hit at around two hundred miles an hour."
+ },
+ {
+  "id": "m4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "So never drop anything from a height. Watch the full video."
+ },
+ {
+  "id": "n1",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "You might be holding one of the last pennies ever made."
+ },
+ {
+  "id": "n2",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "By the end, each one cost the Mint almost four cents to make."
+ },
+ {
+  "id": "n3",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "So in November twenty twenty-five, the US Mint struck its final penny for everyday use."
+ },
+ {
+  "id": "n4",
+  "voice": "en-US-AvaMultilingualNeural",
+  "speed": 1.0,
+  "text": "But could one dropped from a skyscraper kill you? Watch the full video."
+ }
+]
